@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# --- Tooling caches ---
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- Data ---
+# Raw feeds are large binaries and change every day. Never commit them.
+data/raw/
+*.zip
+# The cleaned dataset in data/processed/ IS committed on purpose - it is the
+# published artifact. If it grows too large, move it to a GitHub Release or
+# Azure Blob Storage instead of ignoring it here.
+
+# --- Local secrets ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
